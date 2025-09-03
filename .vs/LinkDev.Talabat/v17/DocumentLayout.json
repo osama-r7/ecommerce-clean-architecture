@@ -1,0 +1,41 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\FullStack - ASP.NET Course\\Back-End\\Projects\\LinkDev.Talabat\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FC058343-F0D6-876F-1960-8AD85517246A}|LinkDev.Talabat.Client\\LinkDev.Talabat.Client.esproj|d:\\fullstack - asp.net course\\back-end\\projects\\linkdev.talabat\\linkdev.talabat.client\\karma.conf.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{FC058343-F0D6-876F-1960-8AD85517246A}|LinkDev.Talabat.Client\\LinkDev.Talabat.Client.esproj|solutionrelative:linkdev.talabat.client\\karma.conf.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "karma.conf.js",
+              "DocumentMoniker": "D:\\FullStack - ASP.NET Course\\Back-End\\Projects\\LinkDev.Talabat\\LinkDev.Talabat.Client\\karma.conf.js",
+              "RelativeDocumentMoniker": "LinkDev.Talabat.Client\\karma.conf.js",
+              "ToolTip": "D:\\FullStack - ASP.NET Course\\Back-End\\Projects\\LinkDev.Talabat\\LinkDev.Talabat.Client\\karma.conf.js",
+              "RelativeToolTip": "LinkDev.Talabat.Client\\karma.conf.js",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-08-23T03:05:35.165Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
